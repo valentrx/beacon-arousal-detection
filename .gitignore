@@ -1,0 +1,12 @@
+# Données du challenge (non redistribuées)
+*.npy
+*.csv
+*.zip
+*.pdf
+
+# Modèles, caches et soumissions
+outputs/
+
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
